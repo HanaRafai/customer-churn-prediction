@@ -2,21 +2,6 @@
 
 ### A Machine Learning Approach Using XGBoost and Multilayer Perceptron
 
-\<p align="center">
-&#x20; \<strong>Predicting customer churn through machine learning and model comparison.\</strong>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python"/>
-&#x20; \<img src="[https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)" alt="Scikit-learn"/>
-&#x20; \<img src="[https://img.shields.io/badge/XGBoost-189E64?style=for-the-badge](https://img.shields.io/badge/XGBoost-189E64?style=for-the-badge)" alt="XGBoost"/>
-&#x20; \<img src="[https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)" alt="TensorFlow"/>
-&#x20; \<img src="[https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white](https://img.shields.io/badge/Keras-D00000?style=for-the-badge\&logo=keras\&logoColor=white)" alt="Keras"/>
-&#x20; \<img src="[https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge\&logo=googlecolab\&logoColor=white)" alt="Google Colab"/>
-\</p>
-
----
-
 ## 📌 Overview
 
 Customer churn is an important challenge for businesses because losing existing customers can affect revenue and long-term growth.
