@@ -140,10 +140,6 @@ cd customer-churn-prediction
 
 ## 🎓 Academic Context
 
-**Course:** CSC3173 – Artificial Intelligence Programming
-**Institution:** University of Peradeniya
-**Project:** Customer Churn Prediction
+**Course:** CSC3173 – Artificial Intelligence 
 
----
 
-\<p align="center">   \<strong>Exploring Machine Learning through practical implementation and experimentation.\</strong> \</p>
